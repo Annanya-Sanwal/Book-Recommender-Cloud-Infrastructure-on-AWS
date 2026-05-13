@@ -158,8 +158,3 @@ This project runs on the **AWS Free Tier**:
 
 ---
 
----
-
-## 📄 License
-
-MIT License — free to use and modify.
